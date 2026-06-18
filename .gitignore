@@ -1,10 +1,8 @@
 *~
 #*#
-*.zil
 *.z5
 *.z8
 *.zblorb
 *.aastory
-nohup.out
+*.out
 log.txt
-
